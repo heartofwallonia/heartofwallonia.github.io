@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://heartofwallonia.github.io/sitemap.xml
