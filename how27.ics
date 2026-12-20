@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Heart of Wallonia//HOW27//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:how27-20270612@heartofwallonia
+DTSTAMP:20261220T120000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270614
+SUMMARY:Heart of Wallonia Throwdown 2027
+LOCATION:Avenue de l'Espace Sport 4\, 4620 Fléron\, Belgique
+DESCRIPTION:Compétition de cross-training\, 3e édition. Inscriptions : https://competitioncorner.net/events/22573
+END:VEVENT
+END:VCALENDAR
